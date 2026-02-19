@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ea6687, #764ba2);
+    color: #333;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    margin: 30px 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.toolbar {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.toolbar button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #667eea;
+    color: white;
+    transition: 0.3s;
+}
+
+.toolbar button:hover {
+    background: #5a67d8;
+}
+
+.editor-preview {
+    display: flex;
+    gap: 20px;
+}
+
+textarea {
+    width: 50%;
+    height: 500px;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    resize: none;
+    outline: none;
+}
+
+#preview {
+    width: 50%;
+    height: 500px;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    overflow-y: auto;
+    background: #f9f9f9;
+}
+
+/* Markdown Styling */
+
+#preview h1 { font-size: 32px; }
+#preview h2 { font-size: 28px; }
+#preview h3 { font-size: 24px; }
+
+#preview code {
+    background: #eee;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+
+#preview pre {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+}

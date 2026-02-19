@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Markdown Editor + Preview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-title">Markdown Editor + Live Preview</h1>
+
+    <div class="container">
+
+        <div class="toolbar">
+            <button onclick="addHeading()">H1</button>
+            <button onclick="addBold()">Bold</button>
+            <button onclick="addItalic()">Italic</button>
+            <button onclick="addList()">List</button>
+            <button onclick="addCode()">Code</button>
+        </div>
+
+        <div class="editor-preview">
+
+            <textarea id="editor" placeholder="Start typing markdown here..."></textarea>
+
+            <div id="preview"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
